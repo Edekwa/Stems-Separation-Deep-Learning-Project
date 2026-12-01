@@ -40,3 +40,6 @@ Thumbs.db
 .pytest_cache/
 .ruff_cache/
 tensorboard_logs/
+
+perso/
+data/

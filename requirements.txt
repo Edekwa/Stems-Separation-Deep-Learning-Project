@@ -17,6 +17,7 @@ resampy>=0.4
 
 # --- Source separation evaluation ---
 museval>=0.4
+musdb>=0.4.2
 
 # --- Visualization ---
 matplotlib>=3.9
